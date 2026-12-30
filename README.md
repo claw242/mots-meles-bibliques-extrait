@@ -1,6 +1,6 @@
 # Mots mêlés bibliques en gros caractères : 4 grilles à imprimer
 
-Extrait gratuit, pour un usage personnel ou un atelier : [télécharger le PDF (8 pages)](mots-meles-bibliques-extrait.pdf).
+Extrait gratuit, pour un usage personnel ou un atelier : [télécharger le PDF (8 pages)](01-mots-meles-bibliques-extrait.pdf).
 
 - Grille 29 : Moïse devant Pharaon
 - Grille 57 : Le fils prodigue
